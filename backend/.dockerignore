@@ -1,0 +1,9 @@
+# Local build output must not reach the image: host obj/ folders contain a
+# project.assets.json from the host restore that breaks restore inside the container.
+**/bin/
+**/obj/
+**/TestResults/
+tests/
+**/*.user
+.vs/
+.idea/

@@ -1,0 +1,582 @@
+{
+  "brand": {
+    "name": "Offero",
+    "tagline": "Fashion-Sales in deiner Nähe"
+  },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen",
+    "mainNav": "Hauptnavigation",
+    "language": "Sprache"
+  },
+  "nav": {
+    "sales": "Sales",
+    "stores": "Geschäfte",
+    "account": "Konto",
+    "admin": "Admin",
+    "login": "Anmelden"
+  },
+  "city": {
+    "berlin": "Berlin",
+    "current": "Stadt: {{city}}"
+  },
+  "home": {
+    "headline": "Mode-Sales in Berlin. Auf einen Blick.",
+    "intro": "Saisonschlussverkauf, Mid-Season-Sale, Räumungsverkauf oder Flash-Sale – finde reduzierte Mode in Geschäften in deiner Nähe.",
+    "searchLabel": "Postleitzahl oder Stadtteil",
+    "searchPlaceholder": "z. B. 10115 oder Kreuzberg",
+    "searchButton": "Sales finden",
+    "useLocation": "Meinen Standort verwenden",
+    "browseByType": "Nach Sale-Art stöbern"
+  },
+  "saleType": {
+    "seasonal": "Saisonschlussverkauf",
+    "midSeason": "Mid-Season-Sale",
+    "clearance": "Räumungsverkauf",
+    "flash": "Flash-Sale",
+    "other": "Sonstige Aktion"
+  },
+  "comingSoon": {
+    "body": "Dieser Bereich kommt in Phase {{phase}}.",
+    "back": "Zur Startseite"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "body": "Diese Seite gibt es nicht (mehr)."
+  },
+  "footer": {
+    "privacy": "Datenschutz",
+    "imprint": "Impressum",
+    "noInventedData": "Offero zeigt nur Sales aus nachvollziehbaren Quellen – mit Link und Prüfdatum.",
+    "osm": "Karten- und Postleitzahl-Daten © OpenStreetMap-Mitwirkende (ODbL)",
+    "staffLogin": "Team-Login"
+  },
+  "apiStatus": {
+    "checking": "API wird geprüft …",
+    "online": "API online · v{{version}} · {{environment}}",
+    "offline": "API nicht erreichbar"
+  },
+  "common": {
+    "loading": "Wird geladen …",
+    "error": "Da ist etwas schiefgelaufen.",
+    "retry": "Erneut versuchen",
+    "sample": "Beispieldaten",
+    "sampleNotice": "Fiktive Beispieldaten für die Entwicklung – kein echtes Angebot."
+  },
+  "channel": {
+    "online": "Online",
+    "inStore": "Im Geschäft",
+    "both": "Online & im Geschäft"
+  },
+  "discount": {
+    "upTo": "bis zu {{max}} %",
+    "range": "{{min}}–{{max}} %",
+    "from": "ab {{min}} %"
+  },
+  "sale": {
+    "noEnd": "Ohne Enddatum",
+    "ended": "Beendet",
+    "endsInHours_one": "Endet in {{count}} Stunde",
+    "endsInHours_other": "Endet in {{count}} Stunden",
+    "endsInDays_one": "Endet in {{count}} Tag",
+    "endsInDays_other": "Endet in {{count}} Tagen",
+    "distance": "{{distance}} entfernt",
+    "onlineOnly": "Nur online",
+    "lastChecked": "Zuletzt geprüft: {{date}}",
+    "lastCheckedLabel": "Zuletzt geprüft",
+    "validity": "{{from}} – {{to}}",
+    "validFrom": "ab {{from}}",
+    "source": "Zum Angebot beim Händler",
+    "sourceHint": "Externer Link. Angaben laut Händler – bitte vor dem Einkauf dort prüfen.",
+    "stores": "Teilnehmende Geschäfte",
+    "allStores": "Gilt in allen Geschäften von {{retailer}}.",
+    "selectedStores": "Gilt nur in ausgewählten Geschäften.",
+    "brands": "Marken",
+    "categories": "Kategorien",
+    "period": "Zeitraum",
+    "channel": "Einkaufsweg",
+    "discount": "Rabatt",
+    "backToResults": "Zurück zu den Sales"
+  },
+  "search": {
+    "title": "Sales in {{city}}",
+    "subtitle": "Aktuelle Mode-Sales in Geschäften und online – mit Quelle und Prüfdatum.",
+    "results_one": "{{count}} Sale",
+    "results_other": "{{count}} Sales",
+    "noResults": "Keine Sales gefunden",
+    "noResultsHint": "Vergrößere den Umkreis oder entferne Filter.",
+    "sortLabel": "Sortieren",
+    "sort": {
+      "endingSoon": "Endet bald",
+      "discount": "Höchster Rabatt",
+      "newest": "Neueste",
+      "distance": "Entfernung"
+    },
+    "page": "Seite {{page}} von {{pages}}",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "pagination": "Seiten",
+    "filters": "Filter",
+    "showFilters": "Filter anzeigen ({{count}})",
+    "hideFilters": "Filter ausblenden",
+    "reset": "Filter zurücksetzen",
+    "qLabel": "Sales durchsuchen",
+    "qPlaceholder": "Händler, Marke oder Sale suchen"
+  },
+  "filters": {
+    "saleTypes": "Art des Sales",
+    "channel": "Einkaufsweg",
+    "channelAll": "Alle",
+    "includeOnline": "Online-Sales einbeziehen",
+    "minDiscount": "Mindestrabatt",
+    "any": "Beliebig",
+    "minDiscountValue": "ab {{value}} %",
+    "endsWithin": "Endet innerhalb von",
+    "endsWithinDays_one": "{{count}} Tag",
+    "endsWithinDays_other": "{{count}} Tagen",
+    "retailers": "Händler",
+    "brands": "Marken",
+    "categories": "Kategorien"
+  },
+  "location": {
+    "label": "Postleitzahl",
+    "city": "{{city}} – ganze Stadt",
+    "postcode": "PLZ {{code}}",
+    "coordinates": "Dein Standort",
+    "radius": "Umkreis",
+    "radiusValue": "{{km}} km",
+    "postcodePlaceholder": "z. B. 10115",
+    "apply": "Suchen",
+    "useLocation": "Meinen Standort verwenden",
+    "wholeCity": "Ganz {{city}}",
+    "locating": "Standort wird ermittelt …",
+    "geoDenied": "Standort nicht verfügbar. Bitte gib eine Postleitzahl ein.",
+    "postcodeInvalid": "Bitte gib eine 5-stellige Postleitzahl ein.",
+    "postcodeUnknown": "Diese Postleitzahl konnten wir nicht finden.",
+    "section": "Ort wählen"
+  },
+  "stores": {
+    "title": "Geschäfte in der Nähe",
+    "count_one": "{{count}} Geschäft",
+    "count_other": "{{count}} Geschäfte",
+    "none": "Keine Geschäfte gefunden",
+    "address": "Adresse",
+    "openInOsm": "In OpenStreetMap öffnen",
+    "salesHere": "Aktuelle Sales in diesem Geschäft",
+    "noSales": "Aktuell keine Sales in diesem Geschäft."
+  },
+  "retailer": {
+    "website": "Website",
+    "stores": "Geschäfte",
+    "activeSales": "Aktuelle Sales",
+    "noSales": "Aktuell keine Sales.",
+    "shipsToDe": "Liefert nach Deutschland"
+  },
+  "auth": {
+    "title": "Anmelden",
+    "subtitle": "Für dein Konto, Redaktion und Administration.",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "submit": "Anmelden",
+    "logout": "Abmelden",
+    "invalid": "E-Mail oder Passwort ist falsch.",
+    "lockedOut": "Zu viele Fehlversuche. Bitte in 15 Minuten erneut versuchen.",
+    "notConfirmed": "Bitte bestätige zuerst deine E-Mail-Adresse über den Link in unserer E-Mail.",
+    "resend": "Bestätigungslink erneut senden",
+    "resent": "Falls die Adresse registriert ist, ist ein neuer Link unterwegs.",
+    "forgot": "Passwort vergessen?",
+    "noAccount": "Noch kein Konto?",
+    "register": "Registrieren",
+    "devAccounts": "Entwicklung: Team-Konten (antippen, um die E-Mail einzusetzen)",
+    "devPassword": "Passwort: {{name}} in deiner .env"
+  },
+  "admin": {
+    "title": "Verwaltung",
+    "noAccess": "Kein Zugriff",
+    "noAccessHint": "Dieser Bereich ist nur für Redaktion und Administration.",
+    "choose": "Bitte wählen …",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "fixErrors": "Bitte die markierten Felder prüfen.",
+    "role": {
+      "Admin": "Administration",
+      "Editor": "Redaktion"
+    },
+    "languages": {
+      "de": "Deutsch",
+      "en": "Englisch"
+    },
+    "nav": {
+      "dashboard": "Übersicht",
+      "sales": "Sales",
+      "retailers": "Händler",
+      "stores": "Geschäfte",
+      "brands": "Marken",
+      "audit": "Änderungsprotokoll",
+      "dataSources": "Datenquellen",
+      "duplicates": "Mögliche Duplikate"
+    },
+    "status": {
+      "draft": "Entwurf",
+      "pendingReview": "Zur Prüfung",
+      "published": "Veröffentlicht",
+      "rejected": "Abgelehnt",
+      "expired": "Abgelaufen",
+      "removed": "Entfernt"
+    },
+    "dashboard": {
+      "title": "Übersicht",
+      "reviewQueue": "Warten auf Prüfung",
+      "queueEmpty": "Keine Sales warten auf Prüfung.",
+      "review": "Prüfen",
+      "duplicates": "Mögliche Duplikate",
+      "duplicatesOpen_one": "{{count}} offenes Paar wartet auf Prüfung.",
+      "duplicatesOpen_other": "{{count}} offene Paare warten auf Prüfung.",
+      "imports": "Letzte Importe"
+    },
+    "fields": {
+      "name": "Name",
+      "slug": "URL-Kürzel",
+      "slugHint": "Kleinbuchstaben, Ziffern und Bindestriche.",
+      "website": "Website",
+      "logo": "Logo-URL"
+    },
+    "sales": {
+      "new": "Neuer Sale",
+      "search": "Titel oder Händler suchen",
+      "status": "Status",
+      "allStatuses": "Alle Status",
+      "none": "Keine Sales gefunden.",
+      "title": "Titel",
+      "retailer": "Händler",
+      "period": "Zeitraum",
+      "updated": "Geändert",
+      "viewPublic": "Öffentliche Seite",
+      "rejectedBecause": "Abgelehnt:",
+      "workflow": "Prüfprozess",
+      "submit": "Zur Prüfung einreichen",
+      "approve": "Freigeben",
+      "reject": "Ablehnen",
+      "rejectNote": "Begründung für die Redaktion",
+      "rejectConfirm": "Ablehnen und Begründung senden",
+      "unpublish": "Zurückziehen",
+      "remove": "Entfernen",
+      "confirmRemove": "Wirklich entfernen?",
+      "editorEditHint": "Änderungen an veröffentlichten Sales werden erneut geprüft.",
+      "sectionBasics": "Inhalt und Quelle",
+      "sectionOffer": "Angebot und Zeitraum",
+      "sectionTags": "Kategorien und Marken",
+      "language": "Sprache des Originals",
+      "description": "Beschreibung",
+      "translationTitle": "Titel auf {{language}}",
+      "translationDescription": "Beschreibung auf {{language}}",
+      "translationHint": "Optional – wird angezeigt, wenn die Oberfläche auf diese Sprache eingestellt ist.",
+      "sourceUrl": "Quelle (Link zum Angebot)",
+      "sourceHint": "Pflichtfeld: die Seite des Händlers, auf der der Sale steht.",
+      "discountMin": "Rabatt ab (%)",
+      "discountMax": "Rabatt bis (%)",
+      "discountText": "Rabatt als Text",
+      "discountTextHint": "z. B. „2. Teil −30 %“",
+      "startsAt": "Beginn",
+      "endsAt": "Ende",
+      "endsHint": "Leer lassen, wenn kein Ende angegeben ist.",
+      "timeZoneHint": "Alle Zeiten in Berliner Zeit.",
+      "allStores": "Gilt in allen Geschäften des Händlers",
+      "chooseRetailerFirst": "Bitte zuerst einen Händler wählen.",
+      "saveDraft": "Als Entwurf speichern",
+      "saveAndSubmit": "Speichern und zur Prüfung einreichen",
+      "meta": "Erstellt {{created}} · geändert {{updated}} · zuletzt geprüft {{checked}}"
+    },
+    "retailers": {
+      "new": "Neuer Händler",
+      "edit": "{{name}} bearbeiten",
+      "none": "Noch keine Händler.",
+      "active": "Sichtbar",
+      "hidden": "Ausgeblendet",
+      "counts": "{{stores}} Geschäfte · {{sales}} Sales"
+    },
+    "brands": {
+      "new": "Neue Marke",
+      "edit": "{{name}} bearbeiten",
+      "none": "Noch keine Marken."
+    },
+    "stores": {
+      "new": "Neues Geschäft",
+      "edit": "{{name}} bearbeiten",
+      "allRetailers": "Alle Händler",
+      "street": "Straße",
+      "houseNumber": "Hausnummer",
+      "lat": "Breitengrad",
+      "lng": "Längengrad",
+      "phone": "Telefon",
+      "geocode": "Koordinaten aus Adresse ermitteln",
+      "geocodeHint": "Ohne Koordinaten wird die Adresse beim Speichern automatisch gesucht.",
+      "geocodeFailed": "Adresse nicht gefunden – bitte Koordinaten eintragen.",
+      "preview": "Vorschau",
+      "status": {
+        "active": "Geöffnet",
+        "closed": "Geschlossen",
+        "hidden": "Ausgeblendet"
+      }
+    },
+    "audit": {
+      "history": "Änderungsverlauf",
+      "system": "System",
+      "none": "Keine Einträge.",
+      "allTypes": "Alle Bereiche",
+      "entityType": "Bereich",
+      "changes": "Änderungen anzeigen",
+      "action": {
+        "create": "Angelegt",
+        "update": "Geändert",
+        "delete": "Gelöscht"
+      }
+    },
+    "imports": {
+      "intro": "Datenquellen liefern Sales automatisch: Affiliate-Produktfeeds, später Newsletter und Partner-APIs. Scraping nur, wo Nutzungsbedingungen und robots.txt es erlauben – das wird vor dem ersten Lauf dokumentiert. Neue Sales landen in der Prüfung, sofern die Quelle nicht ausdrücklich direkt veröffentlichen darf.",
+      "newSource": "Neue Datenquelle",
+      "jobDashboard": "Job-Dashboard",
+      "noSources": "Noch keine Datenquellen.",
+      "disabled": "Deaktiviert",
+      "autoPublish": "Direkt veröffentlichen",
+      "scheduled": "Zeitplan: {{cron}}",
+      "manualOnly": "Nur manuell",
+      "lastRun": "Letzter Lauf: {{date}}",
+      "neverRun": "Noch nie gelaufen",
+      "runNow": "Jetzt importieren",
+      "runQueued": "Import eingereiht. Das Ergebnis erscheint gleich unter „Letzte Läufe“.",
+      "runDone": "Import abgeschlossen.",
+      "runFailed": "Der Import konnte nicht gestartet werden.",
+      "recentRuns": "Letzte Läufe",
+      "noRuns": "Noch keine Läufe.",
+      "noItems": "Keine Einträge",
+      "runTitle": "Importlauf",
+      "errors": "Fehler",
+      "items": "Gelieferte Einträge",
+      "payload": "Rohdaten der Quelle",
+      "saved": "Gespeichert.",
+      "confirmDelete": "Wirklich löschen (Laufhistorie geht verloren)",
+      "readOnly": "Nur Admins können Datenquellen ändern.",
+      "complianceMissing": "Für diese Quelle ist noch keine Prüfung der Nutzungsbedingungen dokumentiert. Importe werden abgelehnt, bis ein Admin sie erfasst.",
+      "runStatus": {
+        "running": "Läuft",
+        "succeeded": "Erfolgreich",
+        "partial": "Teilweise",
+        "failed": "Fehlgeschlagen"
+      },
+      "trigger": {
+        "schedule": "Zeitplan",
+        "manual": "Manuell"
+      },
+      "outcome": {
+        "created": "Neu",
+        "updated": "Aktualisiert",
+        "unchanged": "Unverändert",
+        "duplicate": "Duplikat",
+        "skipped": "Übersprungen",
+        "failed": "Fehler"
+      },
+      "count": {
+        "created_one": "{{count}} neu",
+        "created_other": "{{count}} neu",
+        "updated_one": "{{count}} aktualisiert",
+        "updated_other": "{{count}} aktualisiert",
+        "unchanged_one": "{{count}} unverändert",
+        "unchanged_other": "{{count}} unverändert",
+        "duplicate_one": "{{count}} Duplikat",
+        "duplicate_other": "{{count}} Duplikate",
+        "skipped_one": "{{count}} übersprungen",
+        "skipped_other": "{{count}} übersprungen",
+        "failed_one": "{{count}} fehlerhaft",
+        "failed_other": "{{count}} fehlerhaft",
+        "expired_one": "{{count}} abgelaufen",
+        "expired_other": "{{count}} abgelaufen"
+      },
+      "field": {
+        "itemsSeen": "Geliefert",
+        "itemsCreated": "Neu",
+        "itemsUpdated": "Aktualisiert",
+        "itemsUnchanged": "Unverändert",
+        "itemsDuplicate": "Duplikate",
+        "itemsSkipped": "Übersprungen",
+        "itemsFailed": "Fehlerhaft",
+        "salesExpired": "Abgelaufen"
+      },
+      "form": {
+        "source": "Quelle",
+        "name": "Name",
+        "retailer": "Händler",
+        "connector": "Connector",
+        "schedule": "Zeitplan (Cron, Berliner Zeit)",
+        "scheduleHint": "5 Felder, z. B. „0 */6 * * *“ = alle 6 Stunden. Leer = nur manuell. Höchstens alle 5 Minuten.",
+        "configuration": "Konfiguration (JSON)",
+        "configurationHint": "Schlüssel oder Zugangsdaten nie hier eintragen – stattdessen ein konfiguriertes Secret über „urlSecret“ referenzieren.",
+        "configInvalid": "Die Konfiguration muss ein gültiges JSON-Objekt sein.",
+        "behaviour": "Verhalten",
+        "enabled": "Aktiv (läuft nach Zeitplan)",
+        "autoPublish": "Neue Sales direkt veröffentlichen",
+        "autoPublishHint": "Nur für vertrauenswürdige, offizielle Quellen. Mögliche Duplikate gehen trotzdem in die Prüfung.",
+        "expireWhenMissing": "Sales ablaufen lassen, die nicht mehr in der Quelle stehen",
+        "compliance": "Nutzungsbedingungen",
+        "complianceNeeded": "Dieser Connector darf erst laufen, wenn ein Admin geprüft hat, dass die Bedingungen der Quelle (Partnerprogramm, robots.txt) diese Nutzung erlauben.",
+        "complianceHint": "Dokumentiere, auf welcher Grundlage die Daten genutzt werden.",
+        "termsReviewed": "Ich habe die Nutzungsbedingungen geprüft – die Nutzung ist erlaubt.",
+        "reviewedBy": "Geprüft von {{who}} am {{date}}",
+        "termsNotes": "Notizen zur Prüfung (Bedingungen, Ansprechpartner, Datum)"
+      }
+    },
+    "duplicates": {
+      "intro": "Ähnliche Sales desselben Händlers mit überlappendem Zeitraum. Behalte einen und entferne den anderen – oder markiere das Paar als „kein Duplikat“.",
+      "status": "Status",
+      "statuses": {
+        "open": "Offen",
+        "merged": "Zusammengeführt",
+        "dismissed": "Kein Duplikat"
+      },
+      "none": "Keine Paare in dieser Ansicht.",
+      "similarity": "{{pct}} % ähnlich",
+      "dismiss": "Kein Duplikat",
+      "newSale": "Neuer Sale",
+      "existingSale": "Vorhandener Sale",
+      "manual": "Manuell erfasst",
+      "keepThis": "Diesen behalten, anderen entfernen"
+    }
+  },
+  "register": {
+    "title": "Konto erstellen",
+    "subtitle": "Merke dir Händler, Marken und Geschäfte und erfahre per E-Mail von neuen Sales.",
+    "displayName": "Name (optional)",
+    "displayNameHint": "So sprechen wir dich in E-Mails an.",
+    "passwordHint": "Mindestens 12 Zeichen mit Groß- und Kleinbuchstaben und einer Ziffer.",
+    "privacy": "Ich habe die Datenschutzhinweise gelesen.",
+    "submit": "Registrieren",
+    "haveAccount": "Schon registriert?",
+    "checkInboxTitle": "Fast geschafft",
+    "checkInbox": "Wir haben dir eine E-Mail an {{email}} geschickt. Bitte bestätige darin deine Adresse – erst dann kannst du dich anmelden."
+  },
+  "confirm": {
+    "title": "E-Mail-Adresse wird bestätigt …",
+    "failedTitle": "Link ungültig",
+    "failed": "Dieser Bestätigungslink ist ungültig oder abgelaufen. Melde dich an, um einen neuen Link anzufordern."
+  },
+  "forgot": {
+    "title": "Passwort vergessen",
+    "hint": "Gib deine E-Mail-Adresse ein. Wir schicken dir einen Link zum Zurücksetzen.",
+    "submit": "Link senden",
+    "sent": "Falls ein bestätigtes Konto zu dieser Adresse existiert, ist ein Link unterwegs."
+  },
+  "reset": {
+    "title": "Neues Passwort",
+    "newPassword": "Neues Passwort",
+    "submit": "Passwort speichern",
+    "doneTitle": "Passwort geändert",
+    "done": "Du kannst dich jetzt mit dem neuen Passwort anmelden.",
+    "invalid": "Dieser Link ist ungültig oder abgelaufen."
+  },
+  "optin": {
+    "title": "Benachrichtigungen werden bestätigt …",
+    "doneTitle": "Benachrichtigungen aktiv",
+    "done": "Danke! Ab jetzt schicken wir dir E-Mails zu neuen Sales deiner Favoriten. Abmelden kannst du dich jederzeit mit einem Klick.",
+    "failedTitle": "Link ungültig",
+    "failed": "Dieser Link ist ungültig, schon benutzt oder abgelaufen. In den Einstellungen kannst du einen neuen anfordern.",
+    "toSettings": "Zu den Einstellungen"
+  },
+  "unsubscribe": {
+    "title": "Benachrichtigungen abbestellen",
+    "question": "Keine Sale-Benachrichtigungen mehr an {{email}} senden?",
+    "submit": "Abbestellen",
+    "doneTitle": "Abgemeldet",
+    "done": "Wir schicken keine Sale-Benachrichtigungen mehr an {{email}}.",
+    "resubscribe": "Doch wieder aktivieren",
+    "invalid": "Dieser Abmeldelink ist ungültig."
+  },
+  "favourite": {
+    "follow": "Merken",
+    "following": "Gemerkt",
+    "followNamed": "{{name}} merken",
+    "unfollowNamed": "{{name}} nicht mehr merken"
+  },
+  "alerts": {
+    "title": "E-Mail-Benachrichtigungen",
+    "confirmEmailFirst": "Bestätige zuerst deine E-Mail-Adresse.",
+    "consentActive": "Benachrichtigungen aktiv",
+    "since": "seit {{date}}",
+    "withdraw": "Abbestellen",
+    "consentPending": "Wir haben dir einen Bestätigungslink geschickt. Klicke ihn an, um die Benachrichtigungen zu aktivieren.",
+    "resendOptIn": "Link erneut senden",
+    "consentText": "Wir schicken dir E-Mails, wenn deine gemerkten Händler, Marken oder Geschäfte einen Sale starten oder ein Sale bald endet. Du bestätigst das per Link in einer E-Mail und kannst dich jederzeit abmelden.",
+    "activate": "Benachrichtigungen aktivieren",
+    "what": "Worüber?",
+    "emailEnabled": "E-Mails senden",
+    "newSales": "Neue Sales",
+    "endingSoon": "Sale endet bald",
+    "endingSoonHours": "Wie lange vorher",
+    "hoursBefore_one": "{{count}} Stunde vorher",
+    "hoursBefore_other": "{{count}} Stunden vorher",
+    "frequency": "Häufigkeit",
+    "instant": "Sofort",
+    "daily": "Einmal täglich (Zusammenfassung)",
+    "digestHour": "Uhrzeit der Zusammenfassung",
+    "maxPerDay": "Höchstens E-Mails pro Tag",
+    "minDiscount": "Mindestrabatt in %",
+    "homePostcode": "Deine Postleitzahl",
+    "homePostcodeHint": "Für Sales in Geschäften in deiner Nähe. Leer = ganz Berlin.",
+    "radius": "Umkreis",
+    "includeOnline": "Online-Sales einschließen",
+    "saleTypes": "Sale-Arten",
+    "categories": "Kategorien",
+    "emptyMeansAll": "Nichts ausgewählt = alle.",
+    "nothingFollowed": "Benachrichtigungen sind aktiv, aber du merkst dir noch nichts. Wir schreiben dir nur zu Händlern, Marken und Geschäften, die du mit „Merken“ markiert hast."
+  },
+  "account": {
+    "title": "Dein Konto",
+    "welcome": "Willkommen! Deine E-Mail-Adresse ist bestätigt.",
+    "saved": "Gespeichert.",
+    "favourites": "Gemerkt",
+    "noFavourites": "Du hast noch nichts gemerkt. Tippe bei Händlern, Marken oder Geschäften auf „Merken“.",
+    "favouriteKinds": {
+      "retailers": "Händler",
+      "brands": "Marken",
+      "stores": "Geschäfte"
+    },
+    "remove": "Entfernen",
+    "profile": "Profil",
+    "language": "Sprache für E-Mails",
+    "languageHint": "Auch die Oberfläche wechselt in diese Sprache.",
+    "privacy": "Datenschutz",
+    "exportHint": "Lade alle Daten herunter, die wir über dich speichern (JSON).",
+    "export": "Meine Daten herunterladen",
+    "consentHistory": "Verlauf deiner Einwilligungen",
+    "granted": "erteilt",
+    "withdrawn": "widerrufen",
+    "consentSource": {
+      "settings": "Einstellungen",
+      "doubleOptIn": "Bestätigungslink",
+      "unsubscribeLink": "Abmeldelink",
+      "accountDeletion": "Kontolöschung"
+    },
+    "deleteTitle": "Konto löschen",
+    "deleteHint": "Löscht dein Konto, deine Favoriten und Einstellungen endgültig. Nachweise über Einwilligungen bewahren wir ohne Bezug zu deinem Konto auf.",
+    "delete": "Konto löschen …",
+    "deletePassword": "Zur Bestätigung: dein Passwort",
+    "deleteConfirm": "Endgültig löschen",
+    "deleteStaff": "Team-Konten werden von einer Administratorin oder einem Administrator entfernt.",
+    "toAdmin": "Zur Verwaltung",
+    "signedInAs": "Angemeldet als {{email}}",
+    "switchUser": "Abmelden / anderes Konto"
+  },
+  "legal": {
+    "draft": "Entwurf – der endgültige Text wird vom Betreiber nach rechtlicher Prüfung bereitgestellt.",
+    "privacyIntro": "Was Offero speichert und warum:",
+    "privacyItems": [
+      "Konto: E-Mail-Adresse, optionaler Name, Sprache und ein sicher gehashtes Passwort – um dich anzumelden.",
+      "Favoriten und Benachrichtigungs-Einstellungen – um dir passende Sales zu schicken.",
+      "Einwilligungen in E-Mail-Benachrichtigungen mit Zeitpunkt, Textversion und einem gehashten Wert der IP-Adresse (nie die IP selbst) – als Nachweis (Art. 7 DSGVO).",
+      "Versandprotokoll der E-Mails – um Doppelungen und zu viele E-Mails zu vermeiden.",
+      "Keine Tracker und keine Werbenetzwerke."
+    ],
+    "privacyRights": "Du kannst deine Daten im Konto jederzeit herunterladen, Benachrichtigungen mit einem Klick abbestellen und dein Konto löschen.",
+    "imprintPending": "Die Angaben zum Betreiber folgen vor dem Start."
+  }
+}

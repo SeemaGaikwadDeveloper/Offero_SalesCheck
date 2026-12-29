@@ -1,0 +1,14 @@
+aw_product_id,merchant_name,product_name,brand_name,category_name,search_price,product_price_old,currency,aw_deep_link,promotional_text,valid_from,valid_to,in_stock
+SAMPLE-NL-1001,Nordlicht Mode (SAMPLE),Damen Strickpullover Wolle,Nordwind Basics,Damen > Pullover,39.95,79.90,EUR,https://example.com/sample/nordlicht-mode/p/1001,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1002,Nordlicht Mode (SAMPLE),Damen Wollmantel lang,Nordwind Basics,Damen > Mäntel,129.00,229.00,EUR,https://example.com/sample/nordlicht-mode/p/1002,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1003,Nordlicht Mode (SAMPLE),Herren Jeans Straight Fit,Kranich Denim,Herren > Jeans,59.95,89.95,EUR,https://example.com/sample/nordlicht-mode/p/1003,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1004,Nordlicht Mode (SAMPLE),Herren Jeansjacke,Kranich Denim,Herren > Jacken,69.95,119.95,EUR,https://example.com/sample/nordlicht-mode/p/1004,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1005,Nordlicht Mode (SAMPLE),Damen Blusenkleid geblümt,Mauerblume,Damen > Kleider,44.95,64.95,EUR,https://example.com/sample/nordlicht-mode/p/1005,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1006,Nordlicht Mode (SAMPLE),Damen Chelsea Boots Leder,Mauerblume,Damen > Schuhe > Stiefel,79.95,139.95,EUR,https://example.com/sample/nordlicht-mode/p/1006,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1007,Nordlicht Mode (SAMPLE),"Herren Schal ""Fjord"" Merino",Nordwind Basics,Herren > Accessoires,19.95,34.95,EUR,https://example.com/sample/nordlicht-mode/p/1007,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1008,Nordlicht Mode (SAMPLE),Herren Rollkragenpullover,Fjordlinie,Herren > Pullover,49.95,69.95,EUR,https://example.com/sample/nordlicht-mode/p/1008,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1
+SAMPLE-NL-1009,Nordlicht Mode (SAMPLE),Damen Cordhose,Kranich Denim,Damen > Hosen,34.95,59.95,EUR,https://example.com/sample/nordlicht-mode/p/1009,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,0
+SAMPLE-NL-1010,Nordlicht Mode (SAMPLE),Damen Basic T-Shirt,Nordwind Basics,Damen > Shirts,12.95,12.95,EUR,https://example.com/sample/nordlicht-mode/p/1010,,,,1
+SAMPLE-NL-1011,Nordlicht Mode (SAMPLE),Herren Hemd Oxford,Nordwind Basics,Herren > Hemden,39.95,,EUR,https://example.com/sample/nordlicht-mode/p/1011,,,,1
+SAMPLE-NL-1012,Nordlicht Mode (SAMPLE),Damen Umhängetasche,Mauerblume,Damen > Taschen,49.95,54.95,EUR,https://example.com/sample/nordlicht-mode/p/1012,,,,1
+SAMPLE-NL-1013,Nordlicht Mode (SAMPLE),Herren Daunenjacke,Fjordlinie,Herren > Jacken,9.95,199.95,EUR,https://example.com/sample/nordlicht-mode/p/1013,Winterschlussverkauf online: bis zu 50 % auf Damen- und Herrenmode,,,1

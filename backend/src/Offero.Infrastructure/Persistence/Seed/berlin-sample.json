@@ -1,0 +1,137 @@
+{
+  "_notice": "SAMPLE DATA – FICTIONAL. Retailers, brands, stores and offers below are invented for development. Store coordinates are approximate points on real Berlin shopping streets. Source URLs use the reserved example.com domain. Never load this outside Development.",
+  "brands": [
+    { "key": "nordwind",   "name": "Nordwind Basics" },
+    { "key": "kranich",    "name": "Kranich Denim" },
+    { "key": "mauerblume", "name": "Mauerblume" },
+    { "key": "sprint23",   "name": "Sprint 23" },
+    { "key": "fuchsbau",   "name": "Fuchsbau Kids" },
+    { "key": "lederwerk",  "name": "Lederwerk" }
+  ],
+  "retailers": [
+    {
+      "key": "nordlicht", "name": "Nordlicht Mode", "slug": "nordlicht-mode",
+      "description": "Fiktive Modekette für Damen- und Herrenmode (Beispieldaten).",
+      "brands": ["nordwind", "kranich", "mauerblume"],
+      "stores": [
+        { "key": "nordlicht-alex",     "name": "Nordlicht Mode Alexanderplatz", "street": "Alexanderplatz",   "houseNumber": "9",  "postcode": "10178", "lat": 52.52190, "lng": 13.41320 },
+        { "key": "nordlicht-tauentzien","name": "Nordlicht Mode Tauentzien",    "street": "Tauentzienstraße", "houseNumber": "15", "postcode": "10789", "lat": 52.50170, "lng": 13.34200 },
+        { "key": "nordlicht-steglitz", "name": "Nordlicht Mode Steglitz",       "street": "Schloßstraße",     "houseNumber": "40", "postcode": "12163", "lat": 52.45730, "lng": 13.32100 }
+      ]
+    },
+    {
+      "key": "spreeufer", "name": "Spreeufer Outlet", "slug": "spreeufer-outlet",
+      "description": "Fiktiver Outlet-Store mit Restposten (Beispieldaten).",
+      "brands": ["kranich", "mauerblume", "lederwerk"],
+      "stores": [
+        { "key": "spreeufer-warschauer", "name": "Spreeufer Outlet Friedrichshain", "street": "Warschauer Straße", "houseNumber": "50", "postcode": "10243", "lat": 52.50540, "lng": 13.44930 }
+      ]
+    },
+    {
+      "key": "kiezkind", "name": "Kiezkind", "slug": "kiezkind",
+      "description": "Fiktiver Laden für Kindermode (Beispieldaten).",
+      "brands": ["fuchsbau"],
+      "stores": [
+        { "key": "kiezkind-kastanie", "name": "Kiezkind Prenzlauer Berg", "street": "Kastanienallee", "houseNumber": "40", "postcode": "10435", "lat": 52.53830, "lng": 13.40950 }
+      ]
+    },
+    {
+      "key": "laufwerk", "name": "Laufwerk Sport", "slug": "laufwerk-sport",
+      "description": "Fiktiver Sportfachhandel für Laufschuhe und Trainingsbekleidung (Beispieldaten).",
+      "brands": ["sprint23"],
+      "stores": [
+        { "key": "laufwerk-neukoelln",   "name": "Laufwerk Sport Neukölln",       "street": "Karl-Marx-Straße",     "houseNumber": "80", "postcode": "12043", "lat": 52.47800, "lng": 13.43900 },
+        { "key": "laufwerk-wilmersdorf", "name": "Laufwerk Sport Charlottenburg", "street": "Wilmersdorfer Straße", "houseNumber": "60", "postcode": "10627", "lat": 52.50800, "lng": 13.30500 }
+      ]
+    },
+    {
+      "key": "atelier", "name": "Atelier Linden", "slug": "atelier-linden",
+      "description": "Fiktive Boutique für Taschen und Accessoires (Beispieldaten).",
+      "brands": ["lederwerk"],
+      "stores": [
+        { "key": "atelier-friedrich", "name": "Atelier Linden Friedrichstraße", "street": "Friedrichstraße", "houseNumber": "70", "postcode": "10117", "lat": 52.51450, "lng": 13.38980 }
+      ]
+    },
+    {
+      "key": "pixelnaht", "name": "Pixelnaht", "slug": "pixelnaht",
+      "description": "Fiktiver Onlineshop ohne Ladengeschäft (Beispieldaten).",
+      "brands": ["lederwerk", "mauerblume"],
+      "stores": []
+    }
+  ],
+  "sales": [
+    {
+      "retailer": "nordlicht", "saleType": "seasonal", "channel": "both",
+      "title": "Winterschlussverkauf: bis zu 50 % auf Damen- und Herrenmode",
+      "titleEn": "Winter sale: up to 50% off women's and men's fashion",
+      "description": "Reduzierte Mäntel, Strick und Denim in allen Filialen und online.",
+      "descriptionEn": "Reduced coats, knitwear and denim in all stores and online.",
+      "discountMin": 20, "discountMax": 50, "startsInHours": -144, "endsInHours": 480,
+      "brands": ["nordwind", "kranich"], "categories": ["women", "men"]
+    },
+    {
+      "retailer": "nordlicht", "saleType": "flash", "channel": "inStore",
+      "title": "Flash-Sale am Alexanderplatz: 30 % auf Strick",
+      "titleEn": "Flash sale at Alexanderplatz: 30% off knitwear",
+      "discountMax": 30, "startsInHours": -12, "endsInHours": 20,
+      "stores": ["nordlicht-alex"], "brands": ["nordwind"], "categories": ["women"]
+    },
+    {
+      "retailer": "spreeufer", "saleType": "clearance", "channel": "inStore",
+      "title": "Räumungsverkauf: alles muss raus",
+      "titleEn": "Clearance: everything must go",
+      "description": "Restposten aus allen Abteilungen.",
+      "discountMin": 40, "discountMax": 70, "startsInHours": -240, "endsInHours": 144,
+      "brands": ["kranich", "mauerblume"], "categories": ["women", "men", "shoes"]
+    },
+    {
+      "retailer": "kiezkind", "saleType": "midSeason", "channel": "both",
+      "title": "Mid-Season-Sale: bis zu 40 % auf Kinderjacken",
+      "titleEn": "Mid-season sale: up to 40% off kids' jackets",
+      "discountMax": 40, "startsInHours": -72, "endsInHours": 288,
+      "brands": ["fuchsbau"], "categories": ["kids", "outdoor"]
+    },
+    {
+      "retailer": "laufwerk", "saleType": "seasonal", "channel": "both",
+      "title": "Laufschuhe der Vorsaison bis zu 60 % günstiger",
+      "titleEn": "Last season's running shoes up to 60% off",
+      "discountMin": 25, "discountMax": 60, "startsInHours": -96, "endsInHours": 600,
+      "brands": ["sprint23"], "categories": ["shoes", "sportswear"]
+    },
+    {
+      "retailer": "laufwerk", "saleType": "flash", "channel": "online",
+      "title": "Online-Flash-Sale: 25 % auf Trainingsbekleidung",
+      "titleEn": "Online flash sale: 25% off training wear",
+      "discountMax": 25, "startsInHours": -6, "endsInHours": 30,
+      "brands": ["sprint23"], "categories": ["sportswear"]
+    },
+    {
+      "retailer": "atelier", "saleType": "other", "channel": "inStore",
+      "title": "Zweites Teil −30 % auf Taschen",
+      "titleEn": "Second item 30% off bags",
+      "discountMax": 30, "discountText": "2. Teil −30 %", "startsInHours": -48, "endsInHours": null,
+      "stores": ["atelier-friedrich"], "brands": ["lederwerk"], "categories": ["bags", "accessories"]
+    },
+    {
+      "retailer": "pixelnaht", "saleType": "midSeason", "channel": "online",
+      "title": "Mid-Season-Sale im Onlineshop",
+      "titleEn": "Mid-season sale in the online shop",
+      "discountMin": 30, "discountMax": 50, "startsInHours": -120, "endsInHours": 216,
+      "brands": ["lederwerk", "mauerblume"], "categories": ["bags", "accessories", "women"]
+    },
+    {
+      "retailer": "pixelnaht", "saleType": "flash", "channel": "online",
+      "title": "Angekündigt: Flash-Sale am Wochenende",
+      "titleEn": "Announced: weekend flash sale",
+      "discountMax": 20, "startsInHours": 72, "endsInHours": 120,
+      "categories": ["accessories"]
+    },
+    {
+      "retailer": "nordlicht", "saleType": "seasonal", "channel": "both",
+      "title": "Herbst-Sale (beendet)",
+      "titleEn": "Autumn sale (ended)",
+      "discountMax": 40, "startsInHours": -720, "endsInHours": -48,
+      "categories": ["women"]
+    }
+  ]
+}

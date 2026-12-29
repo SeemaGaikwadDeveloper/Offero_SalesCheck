@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Missing XML comments are not reported. Nullable warnings stay visible but don't fail the build
+         (third-party APIs such as FluentValidation differ in their nullable annotations). -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <Version>0.1.0</Version>
+    <Company>Offero</Company>
+    <Product>Offero</Product>
+  </PropertyGroup>
+</Project>

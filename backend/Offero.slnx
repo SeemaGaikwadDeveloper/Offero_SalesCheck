@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Offero.Domain/Offero.Domain.csproj" />
+    <Project Path="src/Offero.Application/Offero.Application.csproj" />
+    <Project Path="src/Offero.Connectors.Abstractions/Offero.Connectors.Abstractions.csproj" />
+    <Project Path="src/Offero.Connectors/Offero.Connectors.csproj" />
+    <Project Path="src/Offero.Infrastructure/Offero.Infrastructure.csproj" />
+    <Project Path="src/Offero.Api/Offero.Api.csproj" />
+    <Project Path="src/Offero.Worker/Offero.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Offero.Domain.Tests/Offero.Domain.Tests.csproj" />
+    <Project Path="tests/Offero.Application.Tests/Offero.Application.Tests.csproj" />
+    <Project Path="tests/Offero.Connectors.Tests/Offero.Connectors.Tests.csproj" />
+    <Project Path="tests/Offero.Api.IntegrationTests/Offero.Api.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

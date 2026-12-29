@@ -1,0 +1,582 @@
+{
+  "brand": {
+    "name": "Offero",
+    "tagline": "Fashion sales near you"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "mainNav": "Main navigation",
+    "language": "Language"
+  },
+  "nav": {
+    "sales": "Sales",
+    "stores": "Stores",
+    "account": "Account",
+    "admin": "Admin",
+    "login": "Sign in"
+  },
+  "city": {
+    "berlin": "Berlin",
+    "current": "City: {{city}}"
+  },
+  "home": {
+    "headline": "Fashion sales in Berlin. At a glance.",
+    "intro": "End-of-season, mid-season, clearance or flash sales – find discounted fashion in stores near you.",
+    "searchLabel": "Postcode or district",
+    "searchPlaceholder": "e.g. 10115 or Kreuzberg",
+    "searchButton": "Find sales",
+    "useLocation": "Use my location",
+    "browseByType": "Browse by sale type"
+  },
+  "saleType": {
+    "seasonal": "End-of-season sale",
+    "midSeason": "Mid-season sale",
+    "clearance": "Clearance",
+    "flash": "Flash sale",
+    "other": "Other promotion"
+  },
+  "comingSoon": {
+    "body": "This section arrives in phase {{phase}}.",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page doesn't exist (any more)."
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "imprint": "Imprint",
+    "noInventedData": "Offero only shows sales from traceable sources – with a link and a last-checked date.",
+    "osm": "Map and postcode data © OpenStreetMap contributors (ODbL)",
+    "staffLogin": "Staff login"
+  },
+  "apiStatus": {
+    "checking": "Checking API …",
+    "online": "API online · v{{version}} · {{environment}}",
+    "offline": "API unreachable"
+  },
+  "common": {
+    "loading": "Loading …",
+    "error": "Something went wrong.",
+    "retry": "Try again",
+    "sample": "Sample data",
+    "sampleNotice": "Fictional sample data for development – not a real offer."
+  },
+  "channel": {
+    "online": "Online",
+    "inStore": "In store",
+    "both": "Online & in store"
+  },
+  "discount": {
+    "upTo": "up to {{max}}%",
+    "range": "{{min}}–{{max}}%",
+    "from": "from {{min}}%"
+  },
+  "sale": {
+    "noEnd": "No end date",
+    "ended": "Ended",
+    "endsInHours_one": "Ends in {{count}} hour",
+    "endsInHours_other": "Ends in {{count}} hours",
+    "endsInDays_one": "Ends in {{count}} day",
+    "endsInDays_other": "Ends in {{count}} days",
+    "distance": "{{distance}} away",
+    "onlineOnly": "Online only",
+    "lastChecked": "Last checked: {{date}}",
+    "lastCheckedLabel": "Last checked",
+    "validity": "{{from}} – {{to}}",
+    "validFrom": "from {{from}}",
+    "source": "View offer at retailer",
+    "sourceHint": "External link. Details as stated by the retailer – please check there before buying.",
+    "stores": "Participating stores",
+    "allStores": "Valid in all {{retailer}} stores.",
+    "selectedStores": "Valid in selected stores only.",
+    "brands": "Brands",
+    "categories": "Categories",
+    "period": "Period",
+    "channel": "Where",
+    "discount": "Discount",
+    "backToResults": "Back to sales"
+  },
+  "search": {
+    "title": "Sales in {{city}}",
+    "subtitle": "Current fashion sales in stores and online – with source and last-checked date.",
+    "results_one": "{{count}} sale",
+    "results_other": "{{count}} sales",
+    "noResults": "No sales found",
+    "noResultsHint": "Increase the radius or remove filters.",
+    "sortLabel": "Sort",
+    "sort": {
+      "endingSoon": "Ending soon",
+      "discount": "Highest discount",
+      "newest": "Newest",
+      "distance": "Distance"
+    },
+    "page": "Page {{page}} of {{pages}}",
+    "prev": "Previous",
+    "next": "Next",
+    "pagination": "Pages",
+    "filters": "Filters",
+    "showFilters": "Show filters ({{count}})",
+    "hideFilters": "Hide filters",
+    "reset": "Reset filters",
+    "qLabel": "Search sales",
+    "qPlaceholder": "Search retailer, brand or sale"
+  },
+  "filters": {
+    "saleTypes": "Sale type",
+    "channel": "Where to shop",
+    "channelAll": "All",
+    "includeOnline": "Include online sales",
+    "minDiscount": "Minimum discount",
+    "any": "Any",
+    "minDiscountValue": "{{value}}% or more",
+    "endsWithin": "Ends within",
+    "endsWithinDays_one": "{{count}} day",
+    "endsWithinDays_other": "{{count}} days",
+    "retailers": "Retailers",
+    "brands": "Brands",
+    "categories": "Categories"
+  },
+  "location": {
+    "label": "Postcode",
+    "city": "{{city}} – whole city",
+    "postcode": "Postcode {{code}}",
+    "coordinates": "Your location",
+    "radius": "Radius",
+    "radiusValue": "{{km}} km",
+    "postcodePlaceholder": "e.g. 10115",
+    "apply": "Search",
+    "useLocation": "Use my location",
+    "wholeCity": "All of {{city}}",
+    "locating": "Finding your location …",
+    "geoDenied": "Location unavailable. Please enter a postcode.",
+    "postcodeInvalid": "Please enter a 5-digit postcode.",
+    "postcodeUnknown": "We couldn't find this postcode.",
+    "section": "Choose location"
+  },
+  "stores": {
+    "title": "Stores nearby",
+    "count_one": "{{count}} store",
+    "count_other": "{{count}} stores",
+    "none": "No stores found",
+    "address": "Address",
+    "openInOsm": "Open in OpenStreetMap",
+    "salesHere": "Current sales in this store",
+    "noSales": "No sales in this store right now."
+  },
+  "retailer": {
+    "website": "Website",
+    "stores": "Stores",
+    "activeSales": "Current sales",
+    "noSales": "No sales right now.",
+    "shipsToDe": "Ships to Germany"
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "For your account, editors and administrators.",
+    "email": "E-mail",
+    "password": "Password",
+    "submit": "Sign in",
+    "logout": "Sign out",
+    "invalid": "E-mail or password is wrong.",
+    "lockedOut": "Too many failed attempts. Please try again in 15 minutes.",
+    "notConfirmed": "Please confirm your e-mail address first using the link in our e-mail.",
+    "resend": "Send confirmation link again",
+    "resent": "If the address is registered, a new link is on its way.",
+    "forgot": "Forgot your password?",
+    "noAccount": "No account yet?",
+    "register": "Sign up",
+    "devAccounts": "Development: team accounts (tap to fill in the e-mail)",
+    "devPassword": "password: {{name}} in your .env"
+  },
+  "admin": {
+    "title": "Back office",
+    "noAccess": "No access",
+    "noAccessHint": "This area is for editors and administrators only.",
+    "choose": "Please choose …",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "fixErrors": "Please check the highlighted fields.",
+    "role": {
+      "Admin": "Administrator",
+      "Editor": "Editor"
+    },
+    "languages": {
+      "de": "German",
+      "en": "English"
+    },
+    "nav": {
+      "dashboard": "Overview",
+      "sales": "Sales",
+      "retailers": "Retailers",
+      "stores": "Stores",
+      "brands": "Brands",
+      "audit": "Audit log",
+      "dataSources": "Data sources",
+      "duplicates": "Possible duplicates"
+    },
+    "status": {
+      "draft": "Draft",
+      "pendingReview": "In review",
+      "published": "Published",
+      "rejected": "Rejected",
+      "expired": "Expired",
+      "removed": "Removed"
+    },
+    "dashboard": {
+      "title": "Overview",
+      "reviewQueue": "Waiting for review",
+      "queueEmpty": "No sales are waiting for review.",
+      "review": "Review",
+      "duplicates": "Possible duplicates",
+      "duplicatesOpen_one": "{{count}} open pair waiting for review.",
+      "duplicatesOpen_other": "{{count}} open pairs waiting for review.",
+      "imports": "Latest imports"
+    },
+    "fields": {
+      "name": "Name",
+      "slug": "URL slug",
+      "slugHint": "Lower-case letters, digits and hyphens.",
+      "website": "Website",
+      "logo": "Logo URL"
+    },
+    "sales": {
+      "new": "New sale",
+      "search": "Search title or retailer",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "none": "No sales found.",
+      "title": "Title",
+      "retailer": "Retailer",
+      "period": "Period",
+      "updated": "Updated",
+      "viewPublic": "Public page",
+      "rejectedBecause": "Rejected:",
+      "workflow": "Review",
+      "submit": "Submit for review",
+      "approve": "Approve",
+      "reject": "Reject",
+      "rejectNote": "Reason for the editor",
+      "rejectConfirm": "Reject and send reason",
+      "unpublish": "Unpublish",
+      "remove": "Remove",
+      "confirmRemove": "Really remove?",
+      "editorEditHint": "Changes to published sales are reviewed again.",
+      "sectionBasics": "Content and source",
+      "sectionOffer": "Offer and period",
+      "sectionTags": "Categories and brands",
+      "language": "Original language",
+      "description": "Description",
+      "translationTitle": "Title in {{language}}",
+      "translationDescription": "Description in {{language}}",
+      "translationHint": "Optional – shown when the interface is set to that language.",
+      "sourceUrl": "Source (link to the offer)",
+      "sourceHint": "Required: the retailer's page that announces the sale.",
+      "discountMin": "Discount from (%)",
+      "discountMax": "Discount up to (%)",
+      "discountText": "Discount as text",
+      "discountTextHint": "e.g. “2nd item −30%”",
+      "startsAt": "Start",
+      "endsAt": "End",
+      "endsHint": "Leave empty if no end is announced.",
+      "timeZoneHint": "All times are Berlin time.",
+      "allStores": "Valid in all of the retailer's stores",
+      "chooseRetailerFirst": "Please choose a retailer first.",
+      "saveDraft": "Save as draft",
+      "saveAndSubmit": "Save and submit for review",
+      "meta": "Created {{created}} · updated {{updated}} · last checked {{checked}}"
+    },
+    "retailers": {
+      "new": "New retailer",
+      "edit": "Edit {{name}}",
+      "none": "No retailers yet.",
+      "active": "Visible",
+      "hidden": "Hidden",
+      "counts": "{{stores}} stores · {{sales}} sales"
+    },
+    "brands": {
+      "new": "New brand",
+      "edit": "Edit {{name}}",
+      "none": "No brands yet."
+    },
+    "stores": {
+      "new": "New store",
+      "edit": "Edit {{name}}",
+      "allRetailers": "All retailers",
+      "street": "Street",
+      "houseNumber": "House number",
+      "lat": "Latitude",
+      "lng": "Longitude",
+      "phone": "Phone",
+      "geocode": "Find coordinates from address",
+      "geocodeHint": "Without coordinates the address is looked up automatically on save.",
+      "geocodeFailed": "Address not found – please enter coordinates.",
+      "preview": "Preview",
+      "status": {
+        "active": "Open",
+        "closed": "Closed",
+        "hidden": "Hidden"
+      }
+    },
+    "audit": {
+      "history": "Change history",
+      "system": "System",
+      "none": "No entries.",
+      "allTypes": "All areas",
+      "entityType": "Area",
+      "changes": "Show changes",
+      "action": {
+        "create": "Created",
+        "update": "Updated",
+        "delete": "Deleted"
+      }
+    },
+    "imports": {
+      "intro": "Data sources deliver sales automatically: affiliate product feeds now, newsletters and partner APIs later. Scraping only where the terms of use and robots.txt allow it – recorded before the first run. New sales go to review unless the source is explicitly allowed to publish directly.",
+      "newSource": "New data source",
+      "jobDashboard": "Job dashboard",
+      "noSources": "No data sources yet.",
+      "disabled": "Disabled",
+      "autoPublish": "Publishes directly",
+      "scheduled": "Schedule: {{cron}}",
+      "manualOnly": "Manual only",
+      "lastRun": "Last run: {{date}}",
+      "neverRun": "Never run",
+      "runNow": "Import now",
+      "runQueued": "Import queued. The result appears under “Recent runs” shortly.",
+      "runDone": "Import finished.",
+      "runFailed": "The import could not be started.",
+      "recentRuns": "Recent runs",
+      "noRuns": "No runs yet.",
+      "noItems": "No items",
+      "runTitle": "Import run",
+      "errors": "Errors",
+      "items": "Delivered items",
+      "payload": "Raw source data",
+      "saved": "Saved.",
+      "confirmDelete": "Really delete (run history is lost)",
+      "readOnly": "Only admins can change data sources.",
+      "complianceMissing": "No review of this source's terms of use has been recorded yet. Imports are refused until an admin records it.",
+      "runStatus": {
+        "running": "Running",
+        "succeeded": "Succeeded",
+        "partial": "Partial",
+        "failed": "Failed"
+      },
+      "trigger": {
+        "schedule": "Schedule",
+        "manual": "Manual"
+      },
+      "outcome": {
+        "created": "New",
+        "updated": "Updated",
+        "unchanged": "Unchanged",
+        "duplicate": "Duplicate",
+        "skipped": "Skipped",
+        "failed": "Failed"
+      },
+      "count": {
+        "created_one": "{{count}} new",
+        "created_other": "{{count}} new",
+        "updated_one": "{{count}} updated",
+        "updated_other": "{{count}} updated",
+        "unchanged_one": "{{count}} unchanged",
+        "unchanged_other": "{{count}} unchanged",
+        "duplicate_one": "{{count}} duplicate",
+        "duplicate_other": "{{count}} duplicates",
+        "skipped_one": "{{count}} skipped",
+        "skipped_other": "{{count}} skipped",
+        "failed_one": "{{count}} failed",
+        "failed_other": "{{count}} failed",
+        "expired_one": "{{count}} expired",
+        "expired_other": "{{count}} expired"
+      },
+      "field": {
+        "itemsSeen": "Delivered",
+        "itemsCreated": "New",
+        "itemsUpdated": "Updated",
+        "itemsUnchanged": "Unchanged",
+        "itemsDuplicate": "Duplicates",
+        "itemsSkipped": "Skipped",
+        "itemsFailed": "Failed",
+        "salesExpired": "Expired"
+      },
+      "form": {
+        "source": "Source",
+        "name": "Name",
+        "retailer": "Retailer",
+        "connector": "Connector",
+        "schedule": "Schedule (cron, Berlin time)",
+        "scheduleHint": "5 fields, e.g. “0 */6 * * *” = every 6 hours. Empty = manual only. At most every 5 minutes.",
+        "configuration": "Configuration (JSON)",
+        "configurationHint": "Never put keys or credentials here – reference a configured secret with “urlSecret” instead.",
+        "configInvalid": "The configuration must be a valid JSON object.",
+        "behaviour": "Behaviour",
+        "enabled": "Enabled (runs on schedule)",
+        "autoPublish": "Publish new sales directly",
+        "autoPublishHint": "Only for trusted, official sources. Possible duplicates still go to review.",
+        "expireWhenMissing": "Expire sales that are no longer in the source",
+        "compliance": "Terms of use",
+        "complianceNeeded": "This connector may only run once an admin has checked that the source's terms (affiliate programme, robots.txt) allow this use.",
+        "complianceHint": "Record the basis on which the data is used.",
+        "termsReviewed": "I have reviewed the terms of use – this use is allowed.",
+        "reviewedBy": "Reviewed by {{who}} on {{date}}",
+        "termsNotes": "Review notes (terms, contact, date)"
+      }
+    },
+    "duplicates": {
+      "intro": "Similar sales of the same retailer with overlapping dates. Keep one and remove the other – or mark the pair as “not a duplicate”.",
+      "status": "Status",
+      "statuses": {
+        "open": "Open",
+        "merged": "Merged",
+        "dismissed": "Not a duplicate"
+      },
+      "none": "No pairs in this view.",
+      "similarity": "{{pct}}% similar",
+      "dismiss": "Not a duplicate",
+      "newSale": "New sale",
+      "existingSale": "Existing sale",
+      "manual": "Entered by hand",
+      "keepThis": "Keep this one, remove the other"
+    }
+  },
+  "register": {
+    "title": "Create an account",
+    "subtitle": "Save retailers, brands and stores and hear about new sales by e-mail.",
+    "displayName": "Name (optional)",
+    "displayNameHint": "How we address you in e-mails.",
+    "passwordHint": "At least 12 characters with upper- and lower-case letters and a digit.",
+    "privacy": "I have read the privacy notice.",
+    "submit": "Sign up",
+    "haveAccount": "Already registered?",
+    "checkInboxTitle": "Almost done",
+    "checkInbox": "We sent an e-mail to {{email}}. Please confirm your address there – then you can sign in."
+  },
+  "confirm": {
+    "title": "Confirming your e-mail address …",
+    "failedTitle": "Invalid link",
+    "failed": "This confirmation link is invalid or has expired. Sign in to request a new one."
+  },
+  "forgot": {
+    "title": "Forgot password",
+    "hint": "Enter your e-mail address and we'll send you a reset link.",
+    "submit": "Send link",
+    "sent": "If a confirmed account exists for this address, a link is on its way."
+  },
+  "reset": {
+    "title": "New password",
+    "newPassword": "New password",
+    "submit": "Save password",
+    "doneTitle": "Password changed",
+    "done": "You can now sign in with your new password.",
+    "invalid": "This link is invalid or has expired."
+  },
+  "optin": {
+    "title": "Confirming your alerts …",
+    "doneTitle": "Alerts are on",
+    "done": "Thank you! From now on we'll e-mail you about new sales from your favourites. You can unsubscribe at any time with one click.",
+    "failedTitle": "Invalid link",
+    "failed": "This link is invalid, already used or expired. You can request a new one in your settings.",
+    "toSettings": "Go to settings"
+  },
+  "unsubscribe": {
+    "title": "Unsubscribe from alerts",
+    "question": "Stop sending sale alerts to {{email}}?",
+    "submit": "Unsubscribe",
+    "doneTitle": "Unsubscribed",
+    "done": "We will not send sale alerts to {{email}} any more.",
+    "resubscribe": "Turn them back on",
+    "invalid": "This unsubscribe link is invalid."
+  },
+  "favourite": {
+    "follow": "Follow",
+    "following": "Following",
+    "followNamed": "Follow {{name}}",
+    "unfollowNamed": "Unfollow {{name}}"
+  },
+  "alerts": {
+    "title": "E-mail alerts",
+    "confirmEmailFirst": "Confirm your e-mail address first.",
+    "consentActive": "Alerts are on",
+    "since": "since {{date}}",
+    "withdraw": "Unsubscribe",
+    "consentPending": "We sent you a confirmation link. Click it to turn alerts on.",
+    "resendOptIn": "Send link again",
+    "consentText": "We e-mail you when your saved retailers, brands or stores start a sale or a sale is about to end. You confirm this with a link in an e-mail and can unsubscribe at any time.",
+    "activate": "Turn on alerts",
+    "what": "About what?",
+    "emailEnabled": "Send e-mails",
+    "newSales": "New sales",
+    "endingSoon": "Sale ends soon",
+    "endingSoonHours": "How long before",
+    "hoursBefore_one": "{{count}} hour before",
+    "hoursBefore_other": "{{count}} hours before",
+    "frequency": "Frequency",
+    "instant": "Right away",
+    "daily": "Once a day (digest)",
+    "digestHour": "Time of the digest",
+    "maxPerDay": "At most e-mails per day",
+    "minDiscount": "Minimum discount in %",
+    "homePostcode": "Your postcode",
+    "homePostcodeHint": "For sales in stores near you. Empty = all of Berlin.",
+    "radius": "Radius",
+    "includeOnline": "Include online sales",
+    "saleTypes": "Sale types",
+    "categories": "Categories",
+    "emptyMeansAll": "Nothing selected = all.",
+    "nothingFollowed": "Alerts are on, but you don't follow anything yet. We only e-mail you about retailers, brands and stores you marked with “Follow”."
+  },
+  "account": {
+    "title": "Your account",
+    "welcome": "Welcome! Your e-mail address is confirmed.",
+    "saved": "Saved.",
+    "favourites": "Following",
+    "noFavourites": "You don't follow anything yet. Tap “Follow” on retailers, brands or stores.",
+    "favouriteKinds": {
+      "retailers": "Retailers",
+      "brands": "Brands",
+      "stores": "Stores"
+    },
+    "remove": "Remove",
+    "profile": "Profile",
+    "language": "Language for e-mails",
+    "languageHint": "The interface switches to this language too.",
+    "privacy": "Privacy",
+    "exportHint": "Download all data we store about you (JSON).",
+    "export": "Download my data",
+    "consentHistory": "History of your consents",
+    "granted": "granted",
+    "withdrawn": "withdrawn",
+    "consentSource": {
+      "settings": "settings",
+      "doubleOptIn": "confirmation link",
+      "unsubscribeLink": "unsubscribe link",
+      "accountDeletion": "account deletion"
+    },
+    "deleteTitle": "Delete account",
+    "deleteHint": "Permanently deletes your account, favourites and settings. Records of consent decisions are kept without a link to your account.",
+    "delete": "Delete account …",
+    "deletePassword": "To confirm: your password",
+    "deleteConfirm": "Delete permanently",
+    "deleteStaff": "Staff accounts are removed by an administrator.",
+    "toAdmin": "Open back office",
+    "signedInAs": "Signed in as {{email}}",
+    "switchUser": "Sign out / switch account"
+  },
+  "legal": {
+    "draft": "Draft – the final text will be provided by the operator after legal review.",
+    "privacyIntro": "What Offero stores and why:",
+    "privacyItems": [
+      "Account: e-mail address, optional name, language and a securely hashed password – to sign you in.",
+      "Favourites and alert settings – to send you matching sales.",
+      "Consents to e-mail alerts with time, text version and a hash of the IP address (never the IP itself) – as proof (GDPR Art. 7).",
+      "A log of sent e-mails – to avoid duplicates and too many e-mails.",
+      "No trackers and no ad networks."
+    ],
+    "privacyRights": "In your account you can download your data at any time, unsubscribe from alerts with one click and delete your account.",
+    "imprintPending": "Operator details will follow before launch."
+  }
+}

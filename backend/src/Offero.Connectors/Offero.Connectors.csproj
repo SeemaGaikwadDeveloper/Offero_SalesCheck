@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Offero.Connectors</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Options, logging, hosting and IHttpClientFactory. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Offero.Connectors.Abstractions\Offero.Connectors.Abstractions.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Clearly labelled SAMPLE feeds for development, published next to the binaries (sample-feeds/). -->
+    <Content Include="SampleFeeds\*.csv" Link="sample-feeds\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
