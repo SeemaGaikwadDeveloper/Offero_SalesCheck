@@ -24,3 +24,4 @@ ENV ASPNETCORE_HTTP_PORTS=8080
 EXPOSE 8080
 USER $APP_UID
 ENTRYPOINT ["dotnet", "Offero.Api.dll"]
+docker compose up --build
